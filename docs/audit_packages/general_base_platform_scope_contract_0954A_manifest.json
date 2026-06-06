@@ -1,0 +1,56 @@
+{
+  "stage_id": "0954A_GENERAL_BASE_PLATFORM_SCOPE_CONTRACT",
+  "package_type": "github_review_audit_package",
+  "final_status": "GENERAL_BASE_PLATFORM_SCOPE_CONTRACT_PASS",
+  "recommended_next_stage": "0954B_GENERAL_BASE_PLATFORM_SKELETON_APPLY",
+  "zip_path": "docs/audit_packages/general_base_platform_scope_contract_0954A.zip",
+  "zip_self_entry_count": 9,
+  "self_reference_policy": "manifest entry uses SELF_REFERENTIAL_MANIFEST; validator checks all other entries and zip path parity",
+  "files": [
+    {
+      "path": "docs/foundation/general_base_platform_scope_contract_0954A.md",
+      "sha256": "bc6bb50b4c7727a230e79b49507c3e7874d3819b579cf18e7e6511b724745330",
+      "size_bytes": 10667
+    },
+    {
+      "path": "docs/foundation/general_base_platform_scope_contract_0954A.json",
+      "sha256": "8364bb6b1b618c57871744fddf1e15ec204c649795c3e5721e9267adc7fc48a8",
+      "size_bytes": 2679
+    },
+    {
+      "path": "docs/foundation/general_base_platform_module_boundary_0954A.json",
+      "sha256": "1a7290d26165b2c852201d86f7a007bface05974b236a4cff6382d5ec131912c",
+      "size_bytes": 3695
+    },
+    {
+      "path": "docs/foundation/general_base_platform_migration_plan_0954A.md",
+      "sha256": "155f0307b8e6ea45d5f5045d19c06c0654c2959f9996bc3d597cecfcff6d3014",
+      "size_bytes": 3569
+    },
+    {
+      "path": "docs/foundation/general_base_platform_directory_plan_0954A.json",
+      "sha256": "d2c09e9091ec7d6108b70a05429c53a1b5f91afcc24908bc572c9b3df324579b",
+      "size_bytes": 2443
+    },
+    {
+      "path": "docs/audit/general_base_platform_scope_contract_0954A_report.md",
+      "sha256": "fc842905d80807e10846257ecd7377cae84d3a53cd86ad3f2e8cca5609074207",
+      "size_bytes": 3238
+    },
+    {
+      "path": "docs/audit/general_base_platform_scope_contract_0954A_result.json",
+      "sha256": "baf783022129ea92dbae8848e23c3ef627a398eae2c2524ded5132a9fe2cb944",
+      "size_bytes": 1157
+    },
+    {
+      "path": "scripts/validate_general_base_platform_scope_contract_0954A.py",
+      "sha256": "57f78ddd6e1d3fc7a9c7df3cc2e28112d6fa301263bf6324be9cdfd65567f108",
+      "size_bytes": 9417
+    },
+    {
+      "path": "docs/audit_packages/general_base_platform_scope_contract_0954A_manifest.json",
+      "sha256": "SELF_REFERENTIAL_MANIFEST",
+      "size_bytes": -1
+    }
+  ]
+}

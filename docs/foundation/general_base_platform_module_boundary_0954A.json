@@ -1,0 +1,80 @@
+{
+  "stage_id": "0954A_GENERAL_BASE_PLATFORM_SCOPE_CONTRACT",
+  "line_id": "0954_GENERAL_BASE_PLATFORM",
+  "layers": {
+    "platform_core": {
+      "definition": "Subject-neutral runtime, render, candidate, event, package, loading, registry, and audit contracts.",
+      "owns": [
+        "conversation_runtime",
+        "workspace_runtime",
+        "render_block_registry",
+        "action_event_log",
+        "candidate_patch_control",
+        "teacher_confirmation_gate",
+        "output_package_model",
+        "subject_pack_loader",
+        "tool_binding_registry",
+        "audit_validation_framework"
+      ],
+      "must_not_own": [
+        "art_curriculum_content",
+        "art_prompt_text",
+        "art_rubric_dimensions",
+        "art_resource_knowledge",
+        "subject_specific_render_templates"
+      ]
+    },
+    "subject_pack_art": {
+      "definition": "The first subject pack, preserving the current art route as pluggable subject content.",
+      "owns": [
+        "art_curriculum_profile",
+        "art_lesson_templates",
+        "art_knowledge_pack",
+        "art_rubric_schema",
+        "art_tool_bindings",
+        "art_render_templates",
+        "art_prompt_pack",
+        "art_output_package_templates"
+      ],
+      "must_not_own": [
+        "runtime_state_machine",
+        "generic_render_block_registry",
+        "candidate_patch_control_policy",
+        "global_action_event_log",
+        "audit_package_validator"
+      ]
+    },
+    "compatibility": {
+      "definition": "Adapters that keep legacy card/componentGrid routes runnable during migration.",
+      "owns": [
+        "card_updates_to_legacy_card_block",
+        "legacy_component_grid_mount",
+        "0952F_12_card_adapter",
+        "0952G_candidate_patch_adapter"
+      ],
+      "must_not_own": [
+        "new_core_contract_source_of_truth",
+        "new_subject_pack_content",
+        "provider_execution_authorization"
+      ]
+    }
+  },
+  "special_boundaries": {
+    "workspace_render_blocks": "Core render block direction for right-side workspace composition; legacy cards map into controlled blocks.",
+    "provider_candidate_patch_control": "Core candidate-only patch and teacher confirmation policy; provider remains paused in 0954A.",
+    "action_event_log": "Core normalized append-only event model; not memory, Feishu, scoring, or export.",
+    "subject_tool_binding": "Core registry plus subject-pack declarations; no implicit side effects.",
+    "output_package_template": "Core envelope plus subject-specific templates; formal export remains false."
+  },
+  "source_reuse_map": {
+    "frontend/workbench/index.html": "existing integration points and short-term componentGrid mount",
+    "frontend/workbench/workbench_dynamic_cards_v1.js": "render block evidence and action event append pattern",
+    "frontend/workbench/workbench_agent_runtime_client_v1.js": "client runtime state, candidate, and safety flag pattern",
+    "frontend/workbench/workbench_preview_viewmodel_adapter_070G.js": "safe normalization and dangerous gate false policy",
+    "frontend/workbench/agent_output_to_existing_workbench_adapter_0952F_R1.js": "legacy 12-card and provider candidate patch compatibility evidence",
+    "backend/xiaobei_ai/workbench_agent_runtime.py": "dry-run runtime guard, action allowlist, state patch, and response safety",
+    "docs/foundation/workspace_block_contract_073E0.md": "controlled workspace canvas contract",
+    "docs/frontend_experience/workbench_markdown_renderer_v2_contract_070D2.md": "markdown parsed IR and safe render block direction",
+    "docs/gates/provider_backed_runtime_control_contract_0952G.json": "provider candidate patch and event logging policy"
+  }
+}

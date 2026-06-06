@@ -1,0 +1,75 @@
+{
+  "stage_id": "0954A_GENERAL_BASE_PLATFORM_SCOPE_CONTRACT",
+  "line_id": "0954_GENERAL_BASE_PLATFORM",
+  "target_directory_plan_stage": "0954B_GENERAL_BASE_PLATFORM_SKELETON_APPLY",
+  "directories": [
+    {
+      "path": "platform_core/",
+      "layer": "core",
+      "purpose": "Subject-neutral platform contracts and modules."
+    },
+    {
+      "path": "platform_core/render_blocks/",
+      "layer": "core",
+      "purpose": "Render block registry, block schemas, and safe render contracts."
+    },
+    {
+      "path": "platform_core/action_events/",
+      "layer": "core",
+      "purpose": "Normalized action event log contract and event validators."
+    },
+    {
+      "path": "platform_core/provider_candidate_control/",
+      "layer": "core",
+      "purpose": "Candidate patch control, provider intent mapping, and teacher confirmation policy."
+    },
+    {
+      "path": "platform_core/output_package/",
+      "layer": "core",
+      "purpose": "Subject-neutral output package model, readiness gates, and artifact references."
+    },
+    {
+      "path": "subject_packs/art/",
+      "layer": "subject_pack_art",
+      "purpose": "Art subject profile and pack entrypoint."
+    },
+    {
+      "path": "subject_packs/art/prompts/",
+      "layer": "subject_pack_art",
+      "purpose": "Art prompt pack and example instructions."
+    },
+    {
+      "path": "subject_packs/art/rubrics/",
+      "layer": "subject_pack_art",
+      "purpose": "Art rubric schema and process evaluation dimensions."
+    },
+    {
+      "path": "subject_packs/art/tool_bindings/",
+      "layer": "subject_pack_art",
+      "purpose": "Art-specific tool binding declarations."
+    },
+    {
+      "path": "subject_packs/art/render_templates/",
+      "layer": "subject_pack_art",
+      "purpose": "Art render templates that consume core render blocks."
+    },
+    {
+      "path": "compatibility/card_updates/",
+      "layer": "compatibility",
+      "purpose": "card_updates to legacy_card_block adapters and smoke fixtures."
+    },
+    {
+      "path": "compatibility/legacy_component_grid/",
+      "layer": "compatibility",
+      "purpose": "componentGrid mount compatibility and short-term UI adapter notes."
+    }
+  ],
+  "creation_policy": {
+    "new_repo_created": false,
+    "existing_repo_reused": true,
+    "create_in_0954A": false,
+    "create_in_0954B": true,
+    "frontend_rewrite_allowed_in_0954B": false,
+    "backend_rewrite_allowed_in_0954B": false
+  }
+}
